@@ -84,3 +84,10 @@ I'm **Md Shahed**, a Web Developer and Entrepreneur from **Bangladesh** 🇧🇩
 ## 💡 Fun Fact
 
 I automate everything I can — from customer support to community moderation. 🤖
+
+---
+
+## 🤝 Collaboration
+
+Open to collaborating on web development, AI automation, and digital products via **Shahed IT** — https://shahed.com.bd
+
