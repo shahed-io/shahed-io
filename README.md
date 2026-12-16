@@ -69,3 +69,12 @@ I'm **Md Shahed**, a Web Developer and Entrepreneur from **Bangladesh** 🇧🇩
 **💡 Open to collaborations, freelance projects & business partnerships.**
 
 </div>
+
+---
+
+## 📌 Currently Working On
+
+- 🤖 Building **AI automation & digital products** at **Shahed IT**
+- 🌐 Website: **[shahed.com.bd](https://shahed.com.bd)**
+
+
