@@ -78,3 +78,9 @@ I'm **Md Shahed**, a Web Developer and Entrepreneur from **Bangladesh** 🇧🇩
 
 - 🤖 Building **AI automation & digital products** at **Shahed IT**
 - 🌐 Website: **[shahed.com.bd](https://shahed.com.bd)**
+
+---
+
+## 💡 Fun Fact
+
+I automate everything I can — from customer support to community moderation. 🤖
