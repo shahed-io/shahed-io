@@ -1,141 +1,71 @@
-<h1 align="center">Md Shahed</h1>
+<div align="center">
 
-<h3 align="center">
-Founder • Web Developer • Digital Entrepreneur • Brand Builder
-</h3>
+# 👋 Hi, I'm Md Shahed
 
-<p align="center">
-Building Digital Products, AI Solutions & Scalable Online Businesses
-</p>
+### 🚀 Founder of Shahed IT · Senior Web Developer · Digital Entrepreneur
 
-<p align="center">
-<a href="https://shahed.com.bd">Portfolio</a> •
-<a href="https://www.shahed.com.bd">Website</a> •
-<a href="https://github.com/shahed-io">GitHub</a> •
-<a href="https://linkedin.com/in/shahed-io">LinkedIn</a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Building+Digital+Products+%26+AI+Solutions;Web+Development+%7C+Digital+Marketing;Scalable+Online+Businesses+from+Bangladesh" alt="Typing SVG" />
 
----
+[![Website](https://img.shields.io/badge/🌐_shahed.com.bd-2F81F7?style=for-the-badge)](https://shahed.com.bd)
+[![Shahed IT](https://img.shields.io/badge/💼_Shahed_IT-111827?style=for-the-badge)](https://shahed.com.bd)
+[![GitHub](https://img.shields.io/badge/GitHub-shahed--io-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shahed-io)
 
-# 👋 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=shahed-io&style=flat-square&color=2F81F7)
 
-I'm Md Shahed, a Web Developer and Entrepreneur from Bangladesh.
-
-Over the past 7+ years, I have helped businesses, startups and entrepreneurs build modern websites, scalable digital platforms and profitable online brands.
-
-My focus is not only development.
-
-I help businesses grow through:
-
-✔ Modern Web Development
-
-✔ Business Automation
-
-✔ AI-Powered Solutions
-
-✔ SEO & Digital Growth
-
-✔ Branding & Online Presence
-
-✔ E-Commerce Development
+</div>
 
 ---
 
-# 🚀 Current Focus
+## 👨‍💻 About Me
 
-• Building AI-Powered Business Tools
+I'm **Md Shahed**, a Web Developer and Entrepreneur from **Bangladesh** 🇧🇩, and the founder of **Shahed IT** — a software & digital agency building modern websites, AI-powered automation, and scalable online businesses.
 
-• Creating Scalable SaaS Products
-
-• Growing Digital Brands
-
-• Advanced Next.js Applications
-
-• Business Automation Systems
-
-• High-Converting Websites
+- 🔭 Currently building digital products & automation at **Shahed IT**
+- 🌱 Focused on **AI solutions, SaaS & business automation**
+- 💼 Web Development · Digital Marketing · Business Solutions
+- 🌐 Personal website: **[shahed.com.bd](https://shahed.com.bd)**
+- ⚡ Motto: *Ship fast, automate everything, grow daily.*
 
 ---
 
-# 💻 Tech Stack
+## 🛠️ Tech Stack
 
-<p align="center">
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,firebase,tailwind,wordpress,figma,git,github,vscode"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,php,laravel,mysql,postgres,supabase,tailwind,git,github,vscode,linux,figma" alt="Tech Stack" />
 
-</p>
-
----
-
-# 📊 GitHub Analytics
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=shahed-io&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahed-io&layout=compact&theme=tokyonight"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shahed-io&theme=tokyonight"/>
+</div>
 
 ---
 
-# 🏆 Achievements
+## 🚀 What I Do at Shahed IT
 
-<img src="https://github-profile-trophy.vercel.app/?username=shahed-io&theme=algolia&row=2&column=4"/>
-
----
-
-# 🌍 What I Build
-
-### AI Tools
-Smart solutions that automate workflows and increase productivity.
-
-### Business Websites
-Professional websites designed for growth and conversion.
-
-### E-Commerce Platforms
-Fast, secure and scalable online stores.
-
-### Automation Systems
-Reducing manual work through intelligent automation.
-
-### Digital Branding
-Creating powerful online identities that build trust.
+| 💻 Web Development | 📈 Digital Marketing | 🤖 AI & Automation | 🛡️ Maintenance |
+|---|---|---|---|
+| Business websites, e-commerce & custom web apps | SEO, Facebook Ads & growth campaigns | Chatbots, WhatsApp automation & smart workflows | Security, updates & performance care |
 
 ---
 
-# 📈 Professional Highlights
+## 📊 GitHub Stats
 
-✅ 7+ Years Experience
+<div align="center">
 
-✅ 100+ Successful Projects
+<img src="https://github-readme-stats.vercel.app/api?username=shahed-io&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahed-io&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-✅ Founder of Shahed IT
+<img src="https://streak-stats.demolab.com/?user=shahed-io&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
-✅ International Client Experience
-
-✅ SEO & Growth Strategy Expert
-
-✅ Web & Business Consultant
+</div>
 
 ---
 
-# 📫 Contact
+## 🤝 Let's Connect
 
-📧 info.shahedit@gmail.com
+<div align="center">
 
-🌐 https://shahed.com.bd
+[![Website](https://img.shields.io/badge/🌐_shahed.com.bd-2F81F7?style=for-the-badge)](https://shahed.com.bd)
+[![Shahed IT](https://img.shields.io/badge/💼_Shahed_IT-111827?style=for-the-badge)](https://shahed.com.bd)
 
-🏢 Shahed IT
+**💡 Open to collaborations, freelance projects & business partnerships.**
 
-📍 Bangladesh
-
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=shahed-io&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
-
-</p>
-
-<h3 align="center">
-Turning Ideas Into Digital Businesses 🚀
-</h3>
+</div>
