@@ -54,6 +54,8 @@ I'm **Md Shahed**, a Web Developer and Entrepreneur from **Bangladesh** 🇧🇩
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shahed-io&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com/?user=shahed-io&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://github-profile-trophy.vercel.app/?username=shahed-io&theme=tokyonight&no-frame=true&column=7" alt="GitHub Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shahed-io&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 
 </div>
 
@@ -76,5 +78,3 @@ I'm **Md Shahed**, a Web Developer and Entrepreneur from **Bangladesh** 🇧🇩
 
 - 🤖 Building **AI automation & digital products** at **Shahed IT**
 - 🌐 Website: **[shahed.com.bd](https://shahed.com.bd)**
-
-
